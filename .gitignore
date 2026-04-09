@@ -33,6 +33,11 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# database
+signups.db
+signups.db-shm
+signups.db-wal
+
 # vercel
 .vercel
 
